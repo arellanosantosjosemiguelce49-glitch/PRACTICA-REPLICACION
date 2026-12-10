@@ -1,0 +1,10 @@
+# Servidor B - réplica/segundo maestro
+# Valores visibles en la configuración mostrada durante la práctica.
+[mysqld]
+server_id=2
+log_bin=/var/lib/mysql/mariadb-bin
+relay_log=relay-bin
+binlog_format=ROW
+auto_increment_increment=2
+auto_increment_offset=2
+bind-address=0.0.0.0
